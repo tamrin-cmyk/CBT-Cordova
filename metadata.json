@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi CBT SMKs Cordova",
+  "description": "Sistem Computer Based Test (CBT) Online interaktif dilengkapi dengan manajemen kartu ujian, import peserta via XLSX, konfigurasi identitas sekolah, anti-kecurangan cerdas, dan sinkronisasi status real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
